@@ -16,7 +16,6 @@ public class Main {
         for(int b=1;b<=10;b++){
             IO.println(a + " x " + b + "="+a*b);
         }
-1
     }
 
 
