@@ -11,9 +11,12 @@ public class Main {
     IO.print("Enter a number: ");
     myNumber = scanner.nextInt();
 
-    for(int i=1;i<=10;i++)
+    for(int a=1;a<=10;a++)
     {
-        IO.println(myNumber + " x " + i + "="+myNumber*i);
+        for(int b=1;b<=10;b++){
+            IO.println(a + " x " + b + "="+a*b);
+        }
+1
     }
 
 
