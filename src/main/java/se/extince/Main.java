@@ -8,10 +8,10 @@ public class Main {
         // to see how IntelliJ IDEA suggests fixing it.
     int myNumber=0;
     Scanner scanner = new Scanner(System.in);
-    IO.println("Enter a number: ");
+    IO.print("Enter a number: ");
     myNumber = scanner.nextInt();
 
-    for(int i=0;i<=10;i++)
+    for(int i=1;i<=10;i++)
     {
         IO.println(myNumber + " x " + i + "="+myNumber*i);
     }
